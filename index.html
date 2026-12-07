@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhinav Yadav | Software Engineer</title>
+  <meta name="description" content="Abhinav Yadav, Software Engineer building distributed financial data systems with Python, Apache Spark, Delta Lake, Kubernetes, Terraform and AWS.">
+  <meta property="og:title" content="Abhinav Yadav | Software Engineer">
+  <meta property="og:description" content="Distributed financial data systems: Spark on Kubernetes, durable pipelines, LLM agents.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#">Abhinav Yadav</a>
+      <nav aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#decisions">Design decisions</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap">
+      <h1>I build the systems that turn raw financial data into numbers people sign off on.</h1>
+      <p class="lede">Software Engineer at Arcesium in Bengaluru. I own a Spark-on-Kubernetes engine that computes daily loan positions, accrued interest and life-to-date P&amp;L for 5 client environments, and I build the pipelines, infrastructure and LLM agents around it.</p>
+      <div class="actions">
+        <a class="btn primary" href="assets/Abhinav_Yadav_Resume.pdf" download>Download résumé</a>
+        <a class="btn" href="mailto:actcrick02@gmail.com">Email me</a>
+      </div>
+
+      <figure class="flow" aria-labelledby="flow-cap">
+        <div class="scroll" tabindex="0" aria-label="Engine diagram, scrolls sideways on small screens">
+        <svg viewBox="0 0 960 230" role="img" aria-labelledby="flow-title flow-desc" preserveAspectRatio="xMidYMid meet">
+          <title id="flow-title">How the computation engine works</title>
+          <desc id="flow-desc">Loan transactions, prices and servicer files flow into a Spark engine on Kubernetes, which writes daily positions, accrued interest and life-to-date P&amp;L to Delta tables, up to 1.7 million records a day.</desc>
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker>
+          </defs>
+          <!-- sources -->
+          <g class="node src"><rect x="10" y="20" width="200" height="44" rx="8"/><text x="110" y="47">Loan transactions</text></g>
+          <g class="node src"><rect x="10" y="93" width="200" height="44" rx="8"/><text x="110" y="120">Prices and rates</text></g>
+          <g class="node src"><rect x="10" y="166" width="200" height="44" rx="8"/><text x="110" y="193">Servicer files</text></g>
+          <!-- engine -->
+          <g class="node engine"><rect x="335" y="55" width="290" height="120" rx="12"/>
+            <text x="480" y="102" class="engine-title">Spark on Kubernetes</text>
+            <text x="480" y="128" class="engine-sub">Delta Lake, bitemporal, per-tenant flags</text>
+            <text x="480" y="152" class="engine-sub">up to 1.7M records a day</text>
+          </g>
+          <!-- outputs -->
+          <g class="node out"><rect x="750" y="20" width="200" height="44" rx="8"/><text x="850" y="47">Daily positions</text></g>
+          <g class="node out"><rect x="750" y="93" width="200" height="44" rx="8"/><text x="850" y="120">Accrued interest</text></g>
+          <g class="node out"><rect x="750" y="166" width="200" height="44" rx="8"/><text x="850" y="193">Life-to-date P&amp;L</text></g>
+          <!-- edges -->
+          <path id="e1" class="edge" d="M210 42 C 280 42, 280 95, 335 95" marker-end="url(#arrow)"/>
+          <path id="e2" class="edge" d="M210 115 L 335 115" marker-end="url(#arrow)"/>
+          <path id="e3" class="edge" d="M210 188 C 280 188, 280 135, 335 135" marker-end="url(#arrow)"/>
+          <path id="e4" class="edge" d="M625 95 C 690 95, 680 42, 750 42" marker-end="url(#arrow)"/>
+          <path id="e5" class="edge" d="M625 115 L 750 115" marker-end="url(#arrow)"/>
+          <path id="e6" class="edge" d="M625 135 C 690 135, 680 188, 750 188" marker-end="url(#arrow)"/>
+          <!-- records travelling once on load -->
+          <g class="records" aria-hidden="true">
+            <circle r="4" opacity="0"><animateMotion dur="2.4s" begin="0.3s" fill="freeze"><mpath href="#e1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.3s" fill="freeze"/></circle>
+            <circle r="4" opacity="0"><animateMotion dur="2.4s" begin="0.5s" fill="freeze"><mpath href="#e2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.5s" fill="freeze"/></circle>
+            <circle r="4" opacity="0"><animateMotion dur="2.4s" begin="0.7s" fill="freeze"><mpath href="#e3"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="0.7s" fill="freeze"/></circle>
+            <circle r="4" opacity="0"><animateMotion dur="2.4s" begin="2.9s" fill="freeze"><mpath href="#e4"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="2.9s" fill="freeze"/></circle>
+            <circle r="4" opacity="0"><animateMotion dur="2.4s" begin="3.1s" fill="freeze"><mpath href="#e5"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="3.1s" fill="freeze"/></circle>
+            <circle r="4" opacity="0"><animateMotion dur="2.4s" begin="3.3s" fill="freeze"><mpath href="#e6"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.4s" begin="3.3s" fill="freeze"/></circle>
+          </g>
+        </svg>
+        </div>
+        <figcaption id="flow-cap">The engine I own, simplified. It runs in 5 client environments and feeds the daily and month-end files finance teams reconcile against.</figcaption>
+      </figure>
+
+      <dl class="facts">
+        <div><dt>Records computed a day, at peak</dt><dd>1.7M</dd></div>
+        <div><dt>Messages per run after my queue redesign, up from 10</dt><dd>200,000</dd></div>
+        <div><dt>Production incidents resolved within SLA</dt><dd>260+</dd></div>
+        <div><dt>Lending platforms backfilled, with zero impact on live data</dt><dd>16</dd></div>
+      </dl>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="band">
+      <div class="wrap">
+        <h2>Work</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">Jul 2024 to now</p>
+            <div>
+              <h3>Software Engineer, Arcesium</h3>
+              <p class="where">Forward Deployed Software Engineering, Bengaluru</p>
+              <ul>
+                <li>Own a Spark-on-Kubernetes engine for daily loan positions, accrued interest and life-to-date P&amp;L across 5 client environments, over 100+ column schemas.</li>
+                <li>Led its migration to native Spark across 3 repositories, upgrading Spark 3.3 to 3.5 and Delta Lake 2.2 to 3.2 with parity checks on every live table.</li>
+                <li>Wrote 9 custom PySpark operators used in 50+ production pipelines across 4 tenants, including watermark sources that turned a 2-hour chain into one 30-minute run.</li>
+                <li>Built LLM agents for debugging and ingestion: 1 to 2 hours saved per escalation, and about 50% less time per new lending platform.</li>
+                <li>Delivered 9 crypto exchange and vendor API integrations on Airflow and Argo, and led a Python 3.13 migration of a shared library that took failing tests from 28 to 6.</li>
+                <li>On-call for 3 services; 75 to 80%+ test coverage with zero SonarQube blockers for 9 quarters; mentored 4 engineers and taught company-wide Python training.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">Apr to Sep 2023</p>
+            <div>
+              <h3>Web Development Fellow, Drishti CPS Foundation</h3>
+              <p class="where">Technology Innovation Hub, IIT Indore</p>
+              <ul>
+                <li>Built a multi-institution learning management system with JWT authentication, courses and search, using React, Node.js and MongoDB.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">May to Jul 2023</p>
+            <div>
+              <h3>Software Development Intern, Arcesium</h3>
+              <p class="where">Hyderabad</p>
+              <ul>
+                <li>Built an engineering analytics dashboard joining GitLab, Jira, Confluence and SonarQube data into project and contributor metrics, with Python, pandas, S3 and Apache Superset. The internship converted to a full-time offer.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">2020 to 2024</p>
+            <div>
+              <h3>B.Tech, Electrical Engineering, IIT Indore</h3>
+              <p class="where">CGPA 9.40/10, department rank 2</p>
+              <ul>
+                <li>Institute Gold Medal for the best all-rounder among graduating students, 2024.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DECISIONS -->
+    <section id="decisions" class="wrap">
+      <h2>Design decisions</h2>
+      <p class="section-lede">A few choices I made in production systems, with the problem behind each and what changed. Open one to read the trade-off.</p>
+      <div class="decisions">
+        <details>
+          <summary><span class="d-title">Back up before acknowledging</span><span class="d-result">10 → 200,000 messages per run, zero loss</span></summary>
+          <div class="d-body">
+            <p><strong>Problem.</strong> A queue extractor read 10 messages per run and lost data whenever a run failed after deleting messages.</p>
+            <p><strong>Decision.</strong> A read, back up, process, delete state machine. Every batch lands in S3 before it is acknowledged, recovery restores from the last watermark, and empty polls back off and stop.</p>
+            <p><strong>Trade-off.</strong> Extra S3 writes per batch, in exchange for loss-free recovery. It became the team's standard pattern for queue-driven extractors.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="d-title">Watermarks instead of a queue chain</span><span class="d-result">2 hours → one 30-minute run</span></summary>
+          <div class="d-body">
+            <p><strong>Problem.</strong> A P&amp;L dataset depended on a chain of queue, storage, ETL and platform steps; one break stalled everything after it.</p>
+            <p><strong>Decision.</strong> Custom Spark source and destination operators that record a temporal watermark per successful run and read only newer data.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="d-title">Replay history next to production</span><span class="d-result">16 platforms, live tables untouched</span></summary>
+          <div class="d-body">
+            <p><strong>Problem.</strong> Years of loan history had to be rebuilt from servicer files while daily production kept running.</p>
+            <p><strong>Decision.</strong> Raw landing tables kept 1:1 with source files, a cutoff-day snapshot, then a forward replay into shadow tables. Production tables changed only after sign-off.</p>
+            <p><strong>Trade-off.</strong> Double storage and compute during the backfill, in exchange for zero risk to live data.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="d-title">One codebase, per-client flags</span><span class="d-result">3 clients, no cross-client regressions</span></summary>
+          <div class="d-body">
+            <p><strong>Problem.</strong> Three clients needed the same position engine with different columns and logic.</p>
+            <p><strong>Decision.</strong> A single Spark operator with client behaviour behind feature flags; each of 40+ added columns can be skipped per tenant.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="d-title">Pick the platform from data</span><span class="d-result">Parity-checked cutover</span></summary>
+          <div class="d-body">
+            <p><strong>Problem.</strong> Whether to run the engine natively on Spark-on-Kubernetes or inside a managed DAG platform.</p>
+            <p><strong>Decision.</strong> I compared code complexity, data volume and compute-unit cost, then led the move to native Spark with Terraform, Kustomize and a Delta protocol upgrade checked table by table.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="d-title">Self-service through events</span><span class="d-result">Month-end without an engineer</span></summary>
+          <div class="d-body">
+            <p><strong>Problem.</strong> Finance teams needed an engineer every time month-end files had to be produced.</p>
+            <p><strong>Decision.</strong> I designed two approaches with a proof of concept for each. In the event-driven one, a file upload publishes to SNS, a filter policy routes it to an SQS queue with a dead-letter queue, and an Argo Sensor starts the workflow.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="band">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article>
+            <h3>HireRadar</h3>
+            <p class="award">Winner, GitHub track, WittyHacks 2023 (Major League Hacking)</p>
+            <p>A job-matching platform built in 24 hours. It generates tailored résumés and cover letters through the OpenAI API, scores candidate profiles and ranks job openings, with a support ticket system.</p>
+            <p class="stack">React, Node.js, Express, Redux, Firebase, Google OAuth</p>
+            <p class="links"><a href="https://github.com/WittyhacksCR002/WH028_Brute_Force">Source on GitHub</a> <a href="https://devpost.com/software/hireradar">Devpost entry</a></p>
+          </article>
+          <article>
+            <h3>Night Cravings</h3>
+            <p class="award">Winner, Hackistika 2023, 72-hour hackathon, IIT Indore</p>
+            <p>A progressive web app for ordering from the campus night canteen: institute-only Google sign-in, cart, Razorpay payments and live order status, plus an admin dashboard for dishes and orders.</p>
+            <p class="stack">React, Redux, Node.js, Express, Firebase, Netlify, Render</p>
+            <p class="links"><a href="https://github.com/thekhurapaatimind/NightCanteen_PWA_BruteForce">Source on GitHub</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="wrap">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python, SQL, Bash, JavaScript, C++</dd></div>
+        <div><dt>Data</dt><dd>Apache Spark, PySpark, Delta Lake, Snowflake, DuckDB, pandas, PyArrow, ETL, data modeling, bitemporal data</dd></div>
+        <div><dt>Orchestration</dt><dd>Argo Workflows, Apache Airflow, AWS SQS and SNS, event-driven design</dd></div>
+        <div><dt>Cloud and infrastructure</dt><dd>AWS (S3, SQS, SNS, IAM), Kubernetes, Kustomize, Terraform, Docker, GitLab CI/CD</dd></div>
+        <div><dt>Quality and observability</dt><dd>Datadog, Prometheus, SonarQube, pytest, code review, root-cause analysis</dd></div>
+        <div><dt>AI</dt><dd>LLM agents, agentic workflows, prompt engineering, OpenAI API</dd></div>
+        <div><dt>Web</dt><dd>React, Next.js, Node.js, Express, MongoDB, Redux, Firebase, FastAPI, Flask</dd></div>
+        <div><dt>Finance domain</dt><dd>Fund accounting, private credit, loan-level P&amp;L, accrued interest, reconciliation, exchange APIs</dd></div>
+      </dl>
+
+      <h2 class="sub">Recognition</h2>
+      <ul class="plain">
+        <li>Institute Gold Medal, best all-rounder, IIT Indore (2024)</li>
+        <li>Hackathon wins at Hackistika 2023, WittyHacks 2023 and Xpecto 2022 (IIT Mandi); runner-up at HackSDK 2021</li>
+        <li>One of 4 engineers chosen to deliver company-wide Python training to 4 intern batches (2026)</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>I'm happy to talk about data platforms, Spark, or anything on this page.</p>
+        <p class="contact-links">
+          <a href="mailto:actcrick02@gmail.com">actcrick02@gmail.com</a>
+          <a href="https://linkedin.com/in/abhinav-yadav-00a288200">LinkedIn</a>
+          <a href="https://github.com/thekhurapaatimind">GitHub</a>
+          <a href="assets/Abhinav_Yadav_Resume.pdf" download>Résumé (PDF)</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="year">2026</span> Abhinav Yadav. Client systems are described by how they work; no client names or data appear here.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
