@@ -176,6 +176,7 @@ section.wrap { padding-left: 24px; padding-right: 24px; }
 
 /* ---------- Projects ---------- */
 .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+@media (min-width: 861px) { .projects article:last-child { grid-column: 1 / -1; max-width: calc(50% - 24px); } }
 .projects article { border-top: 3px solid var(--teal); padding-top: 20px; }
 .award { color: var(--slate); font-style: italic; margin: 6px 0 14px; }
 .stack { color: var(--slate); font-size: 0.95rem; }

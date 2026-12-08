@@ -41,7 +41,7 @@
     <section class="hero wrap">
       <p class="eyebrow">Software Engineer · Bengaluru · IIT Indore Gold Medallist</p>
       <h1>I build reliable backend and distributed systems that hold up in production.</h1>
-      <p class="lede">2+ years at Arcesium designing high-throughput data pipelines, zero-loss event workflows, Kubernetes infrastructure and practical LLM agents in Python, Spark and AWS. I own a stateful compute engine processing up to 1.7M records a day across 5 isolated tenant environments.</p>
+      <p class="lede">2.5 years at Arcesium designing high-throughput data pipelines, zero-loss event workflows, Kubernetes infrastructure and practical LLM agents in Python, Spark and AWS. I own a stateful compute engine processing up to 1.7M records a day across 5 isolated tenant environments.</p>
       <p class="open-to"><span class="dot" aria-hidden="true"></span>Open to backend, platform, data infrastructure and distributed systems roles.</p>
       <div class="actions">
         <a class="btn primary" href="assets/Abhinav_Yadav_Resume.pdf" download>Download résumé</a>
@@ -114,9 +114,10 @@
                 <li>Redesigned a queue extractor into a durable read → back up → process → delete state machine: 10 → 200,000 messages per run with zero message loss; adopted as the team standard.</li>
                 <li>Led a platform migration across 3 repositories with Terraform and Kustomize, upgrading Spark 3.3 → 3.5 and Delta Lake 2.2 → 3.2 with parity checks on every live table.</li>
                 <li>Wrote 9 reusable PySpark operators used in 50+ production pipelines, including watermark-based incremental sources that replaced a 2-hour dependency chain with one 30-minute run.</li>
-                <li>Built LLM agents for debugging and data ingestion: 1 to 2 hours saved per escalation and about 50% less onboarding time per new data source.</li>
-                <li>Shipped 9 third-party API integrations (auth, pagination, scheduling on Airflow and Argo) and led a Python 3.13 runtime upgrade of a shared library, cutting failing tests from 28 to 6.</li>
-                <li>On-call for 3 services with 260+ incidents resolved within SLA; held 75 to 80%+ test coverage and zero SonarQube blockers for 9 quarters; mentored 4 engineers.</li>
+                <li>Built LLM agents for debugging (runs diagnostic SQL, matches 11 failure patterns: 1 to 2 hours saved per escalation) and data ingestion (about 50% less onboarding time per new data source).</li>
+                <li>Shipped 9 third-party API integrations (auth, pagination, scheduling on Airflow and Argo) and led a Python 3.13 runtime upgrade of a shared library (NumPy 2, pandas 2.2), cutting failing tests from 28 to 6.</li>
+                <li>Cut schema setup from 2 to 3 hours to one command and incident catch-up by 80%; on-call for 3 services with 260+ incidents resolved within SLA; 75 to 80%+ test coverage and zero SonarQube blockers for 9 quarters.</li>
+                <li>Wrote 8 solution designs and 10 runbooks; mentored 4 engineers and trained 4 intern batches in Python.</li>
               </ul>
             </div>
           </li>
@@ -220,6 +221,13 @@
             <p class="links"><a href="https://github.com/WittyhacksCR002/WH028_Brute_Force">Source on GitHub</a> <a href="https://devpost.com/software/hireradar">Devpost entry</a></p>
           </article>
           <article>
+            <h3>LinkedIn Job Hunter and Lead Radar</h3>
+            <p class="award">Personal project, 2026</p>
+            <p>A self-hosted pipeline that finds recent LinkedIn hiring posts, scores them against a candidate profile with LLMs, deduplicates in SQLite and sends Telegram alerts with drafted outreach. Runs hourly on GitHub Actions.</p>
+            <p class="stack">Python, Playwright, Groq LLMs, SQLite, GitHub Actions</p>
+            <p class="links"><a href="https://github.com/thekhurapaatimind/linkedin-job-hunter">Source on GitHub</a></p>
+          </article>
+          <article>
             <h3>Night Cravings</h3>
             <p class="award">Winner, Hackistika 2023, 72-hour hackathon, IIT Indore</p>
             <p>A progressive web app for ordering from the campus night canteen: institute-only Google sign-in, cart, Razorpay payments and live order status, plus an admin dashboard for dishes and orders.</p>
@@ -234,11 +242,11 @@
     <section id="skills" class="wrap">
       <h2>Skills</h2>
       <dl class="skills">
-        <div><dt>Languages</dt><dd>Python, SQL, Bash, JavaScript, C++</dd></div>
-        <div><dt>Backend and APIs</dt><dd>FastAPI, Flask, Node.js, Express, REST API integrations (auth, pagination)</dd></div>
-        <div><dt>Distributed systems and data</dt><dd>Apache Spark, PySpark, Delta Lake, Snowflake, DuckDB, pandas, PyArrow, schema evolution, incremental and bitemporal processing</dd></div>
+        <div><dt>Languages</dt><dd>Python, SQL, Java, Bash, JavaScript, C++</dd></div>
+        <div><dt>Backend and APIs</dt><dd>FastAPI, Flask, Node.js, Express, REST APIs, JWT/HMAC, SQLAlchemy</dd></div>
+        <div><dt>Distributed systems and data</dt><dd>Apache Spark, PySpark, Delta Lake, Snowflake, DuckDB, pandas, NumPy, PyArrow, Spark SQL, schema evolution, incremental and bitemporal processing</dd></div>
         <div><dt>Event-driven and orchestration</dt><dd>AWS SQS and SNS, dead-letter queues, Argo Workflows and Events, Apache Airflow</dd></div>
-        <div><dt>Cloud and infrastructure</dt><dd>AWS (S3, SQS, SNS, IAM), Kubernetes, Kustomize, Terraform, Docker, GitLab CI/CD</dd></div>
+        <div><dt>Cloud and infrastructure</dt><dd>AWS (S3, EC2, SQS, SNS, IAM), Kubernetes, Kustomize, Terraform, Docker, GitLab CI/CD</dd></div>
         <div><dt>Reliability and observability</dt><dd>Datadog, Prometheus, on-call and incident response, root-cause analysis, pytest, SonarQube</dd></div>
         <div><dt>AI</dt><dd>LLM agents, agentic workflows, prompt engineering, OpenAI API</dd></div>
         <div><dt>Frontend</dt><dd>React, Next.js, Redux, MongoDB, Firebase</dd></div>
