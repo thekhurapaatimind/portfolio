@@ -211,28 +211,42 @@
     <!-- PROJECTS -->
     <section id="projects" class="band">
       <div class="wrap">
-        <h2>Projects</h2>
+        <h2>Projects and hackathons</h2>
+        <p class="section-lede">Things I built outside my day job. Four of them won or placed at hackathons, from 24-hour and 72-hour sprints to tech-fest competitions.</p>
         <div class="projects">
-          <article>
-            <h3>HireRadar</h3>
-            <p class="award">Winner, GitHub track, WittyHacks 2023 (Major League Hacking)</p>
-            <p>A job-matching platform built in 24 hours. It generates tailored résumés and cover letters through the OpenAI API, scores candidate profiles and ranks job openings, with a support ticket system.</p>
-            <p class="stack">React, Node.js, Express, Redux, Firebase, Google OAuth</p>
-            <p class="links"><a href="https://github.com/WittyhacksCR002/WH028_Brute_Force">Source on GitHub</a> <a href="https://devpost.com/software/hireradar">Devpost entry</a></p>
-          </article>
           <article>
             <h3>LinkedIn Job Hunter and Lead Radar</h3>
             <p class="award">Personal project, 2026</p>
-            <p>A self-hosted pipeline that finds recent LinkedIn hiring posts, scores them against a candidate profile with LLMs, deduplicates in SQLite and sends Telegram alerts with drafted outreach. Runs hourly on GitHub Actions.</p>
-            <p class="stack">Python, Playwright, Groq LLMs, SQLite, GitHub Actions</p>
+            <p>A self-hosted pipeline that finds recent LinkedIn hiring posts instead of waiting for formal listings. Playwright collects the posts, an LLM scores each one against a candidate profile, and SQLite deduplicates so I never see the same lead twice.</p>
+            <p>Matches arrive as Telegram alerts with a drafted outreach message. The whole thing runs hourly on GitHub Actions, with no server to maintain.</p>
+            <p class="stack">Python, Playwright, Groq LLMs, SQLite, Telegram Bot API, GitHub Actions</p>
             <p class="links"><a href="https://github.com/thekhurapaatimind/linkedin-job-hunter">Source on GitHub</a></p>
           </article>
           <article>
+            <h3>HireRadar</h3>
+            <p class="award">Winner, GitHub track, WittyHacks 2023 (DataCode and Major League Hacking)</p>
+            <p>An offline hackathon where a team of four built a hiring portal in 24 hours. Applicants see a job feed ranked by how well each role fits their skills and experience, and the OpenAI API writes a résumé and cover letter tailored to the applicant and the company.</p>
+            <p>To make profiles more credible, it pulls stats from coding platforms such as GitHub and turns them into a profile score. Companies can also raise tickets against employees who break their bonds, and an admin panel reviews each one.</p>
+            <p class="stack">React, Redux, Node.js, Express, MongoDB, Firebase, JWT, Google OAuth, OpenAI API</p>
+            <p class="links"><a href="https://github.com/WittyhacksCR002/WH028_Brute_Force">Source on GitHub</a> <a href="https://devpost.com/software/hireradar">Devpost entry</a></p>
+          </article>
+          <article>
             <h3>Night Cravings</h3>
-            <p class="award">Winner, Hackistika 2023, 72-hour hackathon, IIT Indore</p>
-            <p>A progressive web app for ordering from the campus night canteen: institute-only Google sign-in, cart, Razorpay payments and live order status, plus an admin dashboard for dishes and orders.</p>
-            <p class="stack">React, Redux, Node.js, Express, Firebase, Netlify, Render</p>
+            <p class="award">Winner, Hackistika 2023, 72-hour hackathon on progressive web apps, IIT Indore</p>
+            <p>A progressive web app for the campus night canteen. Students sign in with their institute Google account, browse the menu, fill a cart, pay through Razorpay and follow their order from Preparing to Ready to Delivered.</p>
+            <p>Canteen staff get an admin dashboard with order counts, status updates and full order details, plus a menu editor to add or remove dishes, toggle availability and set prices, Veg or Non-Veg tags and images.</p>
+            <p class="stack">React, Redux, Node.js, Express, Firebase, Razorpay, Google OAuth, Netlify, Render</p>
             <p class="links"><a href="https://github.com/thekhurapaatimind/NightCanteen_PWA_BruteForce">Source on GitHub</a></p>
+          </article>
+          <article>
+            <h3>Wires and Wonders</h3>
+            <p class="award">Winner, Xpecto 2022, tech fest of IIT Mandi</p>
+            <p>Won the Wires and Wonders event at Xpecto, the annual tech fest of IIT Mandi. The event is an IoT simulation and ideation competition, and it was a win against teams from outside my own campus.</p>
+          </article>
+          <article>
+            <h3>HackSDK</h3>
+            <p class="award">1st runner-up, hackathon by VideoSDK, 2021</p>
+            <p>Finished as first runner-up in a hackathon run by VideoSDK, a company that provides real-time video and audio APIs. This was in 2021, in my second year at IIT Indore.</p>
           </article>
         </div>
       </div>
@@ -256,7 +270,8 @@
       <h2 class="sub">Recognition</h2>
       <ul class="plain">
         <li>Institute Gold Medal, best all-rounder, IIT Indore (2024)</li>
-        <li>Hackathon wins at Hackistika 2023, WittyHacks 2023 and Xpecto 2022 (IIT Mandi); runner-up at HackSDK 2021</li>
+        <li>Hackathon wins at Hackistika 2023, WittyHacks 2023 and Xpecto 2022 (IIT Mandi); runner-up at HackSDK 2021 (details above)</li>
+        <li>Head of Web Development, Research and Industrial Conclave 2023; Chief of Public Affairs, Model United Nations, IIT Indore</li>
         <li>One of 4 engineers chosen to deliver company-wide Python training to 4 intern batches (2026)</li>
       </ul>
     </section>
