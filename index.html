@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abhinav Yadav | Software Engineer</title>
-  <meta name="description" content="Abhinav Yadav, Software Engineer building distributed financial data systems with Python, Apache Spark, Delta Lake, Kubernetes, Terraform and AWS.">
+  <meta name="description" content="Abhinav Yadav, Software Engineer in Bengaluru building backend and distributed systems: high-throughput data pipelines, event-driven workflows, Kubernetes infrastructure and LLM agents, with Python, Spark, Terraform and AWS.">
   <meta property="og:title" content="Abhinav Yadav | Software Engineer">
-  <meta property="og:description" content="Distributed financial data systems: Spark on Kubernetes, durable pipelines, LLM agents.">
+  <meta property="og:description" content="Backend and distributed systems: high-throughput pipelines, zero-loss event workflows, Kubernetes infrastructure, LLM agents.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,8 +39,10 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero wrap">
-      <h1>I build the systems that turn raw financial data into numbers people sign off on.</h1>
-      <p class="lede">Software Engineer at Arcesium in Bengaluru. I own a Spark-on-Kubernetes engine that computes daily loan positions, accrued interest and life-to-date P&amp;L for 5 client environments, and I build the pipelines, infrastructure and LLM agents around it.</p>
+      <p class="eyebrow">Software Engineer · Bengaluru · IIT Indore Gold Medallist</p>
+      <h1>I build reliable backend and distributed systems that hold up in production.</h1>
+      <p class="lede">2+ years at Arcesium designing high-throughput data pipelines, zero-loss event workflows, Kubernetes infrastructure and practical LLM agents in Python, Spark and AWS. I own a stateful compute engine processing up to 1.7M records a day across 5 isolated tenant environments.</p>
+      <p class="open-to"><span class="dot" aria-hidden="true"></span>Open to backend, platform, data infrastructure and distributed systems roles.</p>
       <div class="actions">
         <a class="btn primary" href="assets/Abhinav_Yadav_Resume.pdf" download>Download résumé</a>
         <a class="btn" href="mailto:actcrick02@gmail.com">Email me</a>
@@ -50,24 +52,24 @@
         <div class="scroll" tabindex="0" aria-label="Engine diagram, scrolls sideways on small screens">
         <svg viewBox="0 0 960 230" role="img" aria-labelledby="flow-title flow-desc" preserveAspectRatio="xMidYMid meet">
           <title id="flow-title">How the computation engine works</title>
-          <desc id="flow-desc">Loan transactions, prices and servicer files flow into a Spark engine on Kubernetes, which writes daily positions, accrued interest and life-to-date P&amp;L to Delta tables, up to 1.7 million records a day.</desc>
+          <desc id="flow-desc">Event streams, partner APIs and bulk file drops flow into a stateful Spark engine on Kubernetes, which writes point-in-time state, derived metrics and versioned snapshots to Delta tables, up to 1.7 million records a day.</desc>
           <defs>
             <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker>
           </defs>
           <!-- sources -->
-          <g class="node src"><rect x="10" y="20" width="200" height="44" rx="8"/><text x="110" y="47">Loan transactions</text></g>
-          <g class="node src"><rect x="10" y="93" width="200" height="44" rx="8"/><text x="110" y="120">Prices and rates</text></g>
-          <g class="node src"><rect x="10" y="166" width="200" height="44" rx="8"/><text x="110" y="193">Servicer files</text></g>
+          <g class="node src"><rect x="10" y="20" width="200" height="44" rx="8"/><text x="110" y="47">Event streams</text></g>
+          <g class="node src"><rect x="10" y="93" width="200" height="44" rx="8"/><text x="110" y="120">Partner APIs</text></g>
+          <g class="node src"><rect x="10" y="166" width="200" height="44" rx="8"/><text x="110" y="193">Bulk file drops</text></g>
           <!-- engine -->
           <g class="node engine"><rect x="335" y="55" width="290" height="120" rx="12"/>
             <text x="480" y="102" class="engine-title">Spark on Kubernetes</text>
-            <text x="480" y="128" class="engine-sub">Delta Lake, bitemporal, per-tenant flags</text>
+            <text x="480" y="128" class="engine-sub">Delta Lake · idempotent · multi-tenant</text>
             <text x="480" y="152" class="engine-sub">up to 1.7M records a day</text>
           </g>
           <!-- outputs -->
-          <g class="node out"><rect x="750" y="20" width="200" height="44" rx="8"/><text x="850" y="47">Daily positions</text></g>
-          <g class="node out"><rect x="750" y="93" width="200" height="44" rx="8"/><text x="850" y="120">Accrued interest</text></g>
-          <g class="node out"><rect x="750" y="166" width="200" height="44" rx="8"/><text x="850" y="193">Life-to-date P&amp;L</text></g>
+          <g class="node out"><rect x="750" y="20" width="200" height="44" rx="8"/><text x="850" y="47">Point-in-time state</text></g>
+          <g class="node out"><rect x="750" y="93" width="200" height="44" rx="8"/><text x="850" y="120">Derived metrics</text></g>
+          <g class="node out"><rect x="750" y="166" width="200" height="44" rx="8"/><text x="850" y="193">Versioned snapshots</text></g>
           <!-- edges -->
           <path id="e1" class="edge" d="M210 42 C 280 42, 280 95, 335 95" marker-end="url(#arrow)"/>
           <path id="e2" class="edge" d="M210 115 L 335 115" marker-end="url(#arrow)"/>
@@ -86,14 +88,14 @@
           </g>
         </svg>
         </div>
-        <figcaption id="flow-cap">The engine I own, simplified. It runs in 5 client environments and feeds the daily and month-end files finance teams reconcile against.</figcaption>
+        <figcaption id="flow-cap">The engine I own, simplified: bitemporal, replayable state computed daily for 5 isolated tenants. In production it powers loan-level accounting, where every number gets reconciled, so correctness isn't optional.</figcaption>
       </figure>
 
       <dl class="facts">
         <div><dt>Records computed a day, at peak</dt><dd>1.7M</dd></div>
         <div><dt>Messages per run after my queue redesign, up from 10</dt><dd>200,000</dd></div>
         <div><dt>Production incidents resolved within SLA</dt><dd>260+</dd></div>
-        <div><dt>Lending platforms backfilled, with zero impact on live data</dt><dd>16</dd></div>
+        <div><dt>Data sources backfilled side by side with production, zero live-data impact</dt><dd>16</dd></div>
       </dl>
     </section>
 
@@ -108,12 +110,13 @@
               <h3>Software Engineer, Arcesium</h3>
               <p class="where">Forward Deployed Software Engineering, Bengaluru</p>
               <ul>
-                <li>Own a Spark-on-Kubernetes engine for daily loan positions, accrued interest and life-to-date P&amp;L across 5 client environments, over 100+ column schemas.</li>
-                <li>Led its migration to native Spark across 3 repositories, upgrading Spark 3.3 to 3.5 and Delta Lake 2.2 to 3.2 with parity checks on every live table.</li>
-                <li>Wrote 9 custom PySpark operators used in 50+ production pipelines across 4 tenants, including watermark sources that turned a 2-hour chain into one 30-minute run.</li>
-                <li>Built LLM agents for debugging and ingestion: 1 to 2 hours saved per escalation, and about 50% less time per new lending platform.</li>
-                <li>Delivered 9 crypto exchange and vendor API integrations on Airflow and Argo, and led a Python 3.13 migration of a shared library that took failing tests from 28 to 6.</li>
-                <li>On-call for 3 services; 75 to 80%+ test coverage with zero SonarQube blockers for 9 quarters; mentored 4 engineers and taught company-wide Python training.</li>
+                <li>Own a multi-tenant Spark-on-Kubernetes compute engine processing up to 1.7M records a day across 5 isolated environments and 100+ column schemas (loan positions, accrual and P&amp;L for fund-accounting clients).</li>
+                <li>Redesigned a queue extractor into a durable read → back up → process → delete state machine: 10 → 200,000 messages per run with zero message loss; adopted as the team standard.</li>
+                <li>Led a platform migration across 3 repositories with Terraform and Kustomize, upgrading Spark 3.3 → 3.5 and Delta Lake 2.2 → 3.2 with parity checks on every live table.</li>
+                <li>Wrote 9 reusable PySpark operators used in 50+ production pipelines, including watermark-based incremental sources that replaced a 2-hour dependency chain with one 30-minute run.</li>
+                <li>Built LLM agents for debugging and data ingestion: 1 to 2 hours saved per escalation and about 50% less onboarding time per new data source.</li>
+                <li>Shipped 9 third-party API integrations (auth, pagination, scheduling on Airflow and Argo) and led a Python 3.13 runtime upgrade of a shared library, cutting failing tests from 28 to 6.</li>
+                <li>On-call for 3 services with 260+ incidents resolved within SLA; held 75 to 80%+ test coverage and zero SonarQube blockers for 9 quarters; mentored 4 engineers.</li>
               </ul>
             </div>
           </li>
@@ -154,10 +157,10 @@
     <!-- DECISIONS -->
     <section id="decisions" class="wrap">
       <h2>Design decisions</h2>
-      <p class="section-lede">A few choices I made in production systems, with the problem behind each and what changed. Open one to read the trade-off.</p>
+      <p class="section-lede">Engineering calls I made in production: the problem, the decision, and the trade-off. The patterns (idempotency, incremental processing, isolation, safe migrations) carry over to any backend.</p>
       <div class="decisions">
         <details>
-          <summary><span class="d-title">Back up before acknowledging</span><span class="d-result">10 → 200,000 messages per run, zero loss</span></summary>
+          <summary><span class="d-head"><span class="d-title">Back up before acknowledging</span><span class="d-tags">Durability · at-least-once · backoff</span></span><span class="d-result">10 → 200,000 messages per run, zero loss</span></summary>
           <div class="d-body">
             <p><strong>Problem.</strong> A queue extractor read 10 messages per run and lost data whenever a run failed after deleting messages.</p>
             <p><strong>Decision.</strong> A read, back up, process, delete state machine. Every batch lands in S3 before it is acknowledged, recovery restores from the last watermark, and empty polls back off and stop.</p>
@@ -165,38 +168,39 @@
           </div>
         </details>
         <details>
-          <summary><span class="d-title">Watermarks instead of a queue chain</span><span class="d-result">2 hours → one 30-minute run</span></summary>
+          <summary><span class="d-head"><span class="d-title">Watermarks instead of a queue chain</span><span class="d-tags">Incremental processing · decoupling</span></span><span class="d-result">2 hours → one 30-minute run</span></summary>
           <div class="d-body">
-            <p><strong>Problem.</strong> A P&amp;L dataset depended on a chain of queue, storage, ETL and platform steps; one break stalled everything after it.</p>
-            <p><strong>Decision.</strong> Custom Spark source and destination operators that record a temporal watermark per successful run and read only newer data.</p>
+            <p><strong>Problem.</strong> A downstream reporting dataset depended on a chain of queue, storage, ETL and platform steps; one break stalled everything after it.</p>
+            <p><strong>Decision.</strong> Custom Spark source and destination operators that record a temporal watermark per successful run and read only newer data, so reruns are idempotent.</p>
+            <p><strong>Result.</strong> One self-contained 30-minute run instead of a 2-hour chain with four failure points.</p>
           </div>
         </details>
         <details>
-          <summary><span class="d-title">Replay history next to production</span><span class="d-result">16 platforms, live tables untouched</span></summary>
+          <summary><span class="d-head"><span class="d-title">Replay history next to production</span><span class="d-tags">Shadow tables · zero-downtime backfill</span></span><span class="d-result">16 platforms, live tables untouched</span></summary>
           <div class="d-body">
-            <p><strong>Problem.</strong> Years of loan history had to be rebuilt from servicer files while daily production kept running.</p>
+            <p><strong>Problem.</strong> Years of history from 16 source platforms had to be rebuilt from raw files while daily production kept running.</p>
             <p><strong>Decision.</strong> Raw landing tables kept 1:1 with source files, a cutoff-day snapshot, then a forward replay into shadow tables. Production tables changed only after sign-off.</p>
             <p><strong>Trade-off.</strong> Double storage and compute during the backfill, in exchange for zero risk to live data.</p>
           </div>
         </details>
         <details>
-          <summary><span class="d-title">One codebase, per-client flags</span><span class="d-result">3 clients, no cross-client regressions</span></summary>
+          <summary><span class="d-head"><span class="d-title">One codebase, per-client flags</span><span class="d-tags">Multi-tenancy · feature flags · isolation</span></span><span class="d-result">3 tenants, no cross-tenant regressions</span></summary>
           <div class="d-body">
-            <p><strong>Problem.</strong> Three clients needed the same position engine with different columns and logic.</p>
+            <p><strong>Problem.</strong> Three tenants needed the same compute engine with different columns and business logic, without forking the code.</p>
             <p><strong>Decision.</strong> A single Spark operator with client behaviour behind feature flags; each of 40+ added columns can be skipped per tenant.</p>
           </div>
         </details>
         <details>
-          <summary><span class="d-title">Pick the platform from data</span><span class="d-result">Parity-checked cutover</span></summary>
+          <summary><span class="d-head"><span class="d-title">Pick the platform from data</span><span class="d-tags">Cost modelling · infra as code</span></span><span class="d-result">Parity-checked cutover</span></summary>
           <div class="d-body">
             <p><strong>Problem.</strong> Whether to run the engine natively on Spark-on-Kubernetes or inside a managed DAG platform.</p>
             <p><strong>Decision.</strong> I compared code complexity, data volume and compute-unit cost, then led the move to native Spark with Terraform, Kustomize and a Delta protocol upgrade checked table by table.</p>
           </div>
         </details>
         <details>
-          <summary><span class="d-title">Self-service through events</span><span class="d-result">Month-end without an engineer</span></summary>
+          <summary><span class="d-head"><span class="d-title">Self-service through events</span><span class="d-tags">Event-driven · SNS/SQS · DLQ</span></span><span class="d-result">Month-end without an engineer</span></summary>
           <div class="d-body">
-            <p><strong>Problem.</strong> Finance teams needed an engineer every time month-end files had to be produced.</p>
+            <p><strong>Problem.</strong> Business users needed an engineer every time month-end output files had to be produced.</p>
             <p><strong>Decision.</strong> I designed two approaches with a proof of concept for each. In the event-driven one, a file upload publishes to SNS, a filter policy routes it to an SQS queue with a dead-letter queue, and an Argo Sensor starts the workflow.</p>
           </div>
         </details>
@@ -231,13 +235,14 @@
       <h2>Skills</h2>
       <dl class="skills">
         <div><dt>Languages</dt><dd>Python, SQL, Bash, JavaScript, C++</dd></div>
-        <div><dt>Data</dt><dd>Apache Spark, PySpark, Delta Lake, Snowflake, DuckDB, pandas, PyArrow, ETL, data modeling, bitemporal data</dd></div>
-        <div><dt>Orchestration</dt><dd>Argo Workflows, Apache Airflow, AWS SQS and SNS, event-driven design</dd></div>
+        <div><dt>Backend and APIs</dt><dd>FastAPI, Flask, Node.js, Express, REST API integrations (auth, pagination)</dd></div>
+        <div><dt>Distributed systems and data</dt><dd>Apache Spark, PySpark, Delta Lake, Snowflake, DuckDB, pandas, PyArrow, schema evolution, incremental and bitemporal processing</dd></div>
+        <div><dt>Event-driven and orchestration</dt><dd>AWS SQS and SNS, dead-letter queues, Argo Workflows and Events, Apache Airflow</dd></div>
         <div><dt>Cloud and infrastructure</dt><dd>AWS (S3, SQS, SNS, IAM), Kubernetes, Kustomize, Terraform, Docker, GitLab CI/CD</dd></div>
-        <div><dt>Quality and observability</dt><dd>Datadog, Prometheus, SonarQube, pytest, code review, root-cause analysis</dd></div>
+        <div><dt>Reliability and observability</dt><dd>Datadog, Prometheus, on-call and incident response, root-cause analysis, pytest, SonarQube</dd></div>
         <div><dt>AI</dt><dd>LLM agents, agentic workflows, prompt engineering, OpenAI API</dd></div>
-        <div><dt>Web</dt><dd>React, Next.js, Node.js, Express, MongoDB, Redux, Firebase, FastAPI, Flask</dd></div>
-        <div><dt>Finance domain</dt><dd>Fund accounting, private credit, loan-level P&amp;L, accrued interest, reconciliation, exchange APIs</dd></div>
+        <div><dt>Frontend</dt><dd>React, Next.js, Redux, MongoDB, Firebase</dd></div>
+        <div><dt>Domain</dt><dd>Fund accounting and private credit (loan-level P&amp;L, reconciliation)</dd></div>
       </dl>
 
       <h2 class="sub">Recognition</h2>
@@ -252,7 +257,7 @@
     <section id="contact" class="contact">
       <div class="wrap">
         <h2>Contact</h2>
-        <p>I'm happy to talk about data platforms, Spark, or anything on this page.</p>
+        <p>Open to backend, platform, data infrastructure and distributed systems roles. Let's talk.</p>
         <p class="contact-links">
           <a href="mailto:actcrick02@gmail.com">actcrick02@gmail.com</a>
           <a href="https://linkedin.com/in/abhinav-yadav-00a288200">LinkedIn</a>

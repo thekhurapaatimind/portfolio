@@ -7,6 +7,8 @@ A static, frontend-only portfolio: plain HTML, CSS and a few lines of JavaScript
 - `index.html`: the page
 - `styles.css`: styles, with light and dark themes
 - `script.js`: theme toggle and footer year
+
+Positioning: the copy leads with general backend and distributed-systems engineering; finance-domain detail stays in the work bullets, diagram caption and one skills row. No client names, internal system names or client data appear anywhere.
 - `assets/Abhinav_Yadav_Resume.pdf`: the résumé linked from the page
 - `assets/favicon.svg`: tab icon
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
