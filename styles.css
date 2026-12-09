@@ -228,3 +228,6 @@ section.hero { padding-top: 72px; padding-bottom: 72px; }
   .flow .records { display: none; }
   .decisions summary::after { transition: none; }
 }
+
+#education .timeline { margin-top: 0; }
+#education .timeline > li:last-child { border-bottom: 1px solid var(--rule); }
