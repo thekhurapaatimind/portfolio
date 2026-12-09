@@ -13,6 +13,19 @@
     });
   }
 
+  var header = document.querySelector('.top');
+  var menu = document.querySelector('.menu');
+  if (header && menu) {
+    var setOpen = function (open) {
+      header.classList.toggle('open', open);
+      menu.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    menu.addEventListener('click', function () { setOpen(!header.classList.contains('open')); });
+    header.querySelectorAll('nav a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  }
+
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 
