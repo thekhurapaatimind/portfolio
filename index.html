@@ -8,7 +8,11 @@
   <meta property="og:title" content="Abhinav Yadav | Software Engineer">
   <meta property="og:description" content="Backend and distributed systems: high-throughput pipelines, zero-loss event workflows, Kubernetes infrastructure, LLM agents.">
   <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b6b66">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Abhinav Yadav","jobTitle":"Software Engineer","worksFor":{"@type":"Organization","name":"Arcesium"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Indore"},"address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},"sameAs":["https://linkedin.com/in/abhinav-yadav-00a288200","https://github.com/thekhurapaatimind"]}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
@@ -25,10 +29,10 @@
       <a class="brand" href="#">Abhinav Yadav</a>
       <nav aria-label="Sections">
         <a href="#work">Work</a>
-        <a href="#decisions">Design decisions</a>
+        <a href="#decisions"><span class="nav-lg">Design decisions</span><span class="nav-sm">Decisions</span></a>
         <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
         <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
       <button class="theme" type="button" aria-label="Switch colour theme" title="Switch colour theme">
@@ -43,11 +47,20 @@
       <p class="eyebrow">Software Engineer · Bengaluru · IIT Indore Gold Medallist</p>
       <h1>I build reliable backend and distributed systems that hold up in production.</h1>
       <p class="lede">2.5 years at Arcesium designing high-throughput data pipelines, zero-loss event workflows, Kubernetes infrastructure and practical LLM agents in Python, Spark and AWS. I own a stateful compute engine processing up to 1.7M records a day across 5 isolated tenant environments.</p>
-      <p class="open-to"><span class="dot" aria-hidden="true"></span>Open to backend, platform, data infrastructure and distributed systems roles.</p>
       <div class="actions">
         <a class="btn primary" href="assets/Abhinav_Yadav_Resume.pdf" download>Download résumé</a>
         <a class="btn" href="mailto:actcrick02@gmail.com">Email me</a>
+        <a class="textlink" href="https://linkedin.com/in/abhinav-yadav-00a288200">LinkedIn</a>
+        <a class="textlink" href="https://github.com/thekhurapaatimind">GitHub</a>
       </div>
+      <p class="open-to"><span class="dot" aria-hidden="true"></span>Open to backend, platform, data infrastructure and distributed systems roles.</p>
+
+      <dl class="facts">
+        <div><dt>Records computed a day, at peak</dt><dd>1.7M</dd></div>
+        <div><dt>Messages per run after my queue redesign, up from 10</dt><dd>200,000</dd></div>
+        <div><dt>Production incidents resolved within SLA</dt><dd>260+</dd></div>
+        <div><dt>Data sources backfilled with zero live-data impact</dt><dd>16</dd></div>
+      </dl>
 
       <figure class="flow" aria-labelledby="flow-cap">
         <div class="scroll" tabindex="0" aria-label="Engine diagram, scrolls sideways on small screens">
@@ -92,12 +105,6 @@
         <figcaption id="flow-cap">The engine I own, simplified: bitemporal, replayable state computed daily for 5 isolated tenants. In production it powers loan-level accounting, where every number gets reconciled, so correctness isn't optional.</figcaption>
       </figure>
 
-      <dl class="facts">
-        <div><dt>Records computed a day, at peak</dt><dd>1.7M</dd></div>
-        <div><dt>Messages per run after my queue redesign, up from 10</dt><dd>200,000</dd></div>
-        <div><dt>Production incidents resolved within SLA</dt><dd>260+</dd></div>
-        <div><dt>Data sources backfilled side by side with production, zero live-data impact</dt><dd>16</dd></div>
-      </dl>
     </section>
 
     <!-- WORK -->
@@ -111,14 +118,14 @@
               <h3>Software Engineer, Arcesium</h3>
               <p class="where">Forward Deployed Software Engineering, Bengaluru</p>
               <ul>
-                <li>Own a multi-tenant Spark-on-Kubernetes compute engine processing up to 1.7M records a day across 5 isolated environments and 100+ column schemas (loan positions, accrual and P&amp;L for fund-accounting clients).</li>
-                <li>Redesigned a queue extractor into a durable read → back up → process → delete state machine: 10 → 200,000 messages per run with zero message loss; adopted as the team standard.</li>
-                <li>Led a platform migration across 3 repositories with Terraform and Kustomize, upgrading Spark 3.3 → 3.5 and Delta Lake 2.2 → 3.2 with parity checks on every live table.</li>
-                <li>Wrote 9 reusable PySpark operators used in 50+ production pipelines, including watermark-based incremental sources that replaced a 2-hour dependency chain with one 30-minute run.</li>
-                <li>Built LLM agents for debugging (runs diagnostic SQL, matches 11 failure patterns: 1 to 2 hours saved per escalation) and data ingestion (about 50% less onboarding time per new data source).</li>
-                <li>Shipped 9 third-party API integrations (auth, pagination, scheduling on Airflow and Argo) and led a Python 3.13 runtime upgrade of a shared library (NumPy 2, pandas 2.2), cutting failing tests from 28 to 6.</li>
-                <li>Cut schema setup from 2 to 3 hours to one command and incident catch-up by 80%; on-call for 3 services with 260+ incidents resolved within SLA; 75 to 80%+ test coverage and zero SonarQube blockers for 9 quarters.</li>
-                <li>Wrote 8 solution designs and 10 runbooks; mentored 4 engineers and trained 4 intern batches in Python.</li>
+                <li><strong>Compute engine.</strong> Own a multi-tenant Spark-on-Kubernetes compute engine processing up to 1.7M records a day across 5 isolated environments and 100+ column schemas (loan positions, accrual and P&amp;L for fund-accounting clients).</li>
+                <li><strong>Durable messaging.</strong> Redesigned a queue extractor into a durable read → back up → process → delete state machine: 10 → 200,000 messages per run with zero message loss; adopted as the team standard.</li>
+                <li><strong>Platform migration.</strong> Led a platform migration across 3 repositories with Terraform and Kustomize, upgrading Spark 3.3 → 3.5 and Delta Lake 2.2 → 3.2 with parity checks on every live table.</li>
+                <li><strong>Incremental design.</strong> Wrote 9 reusable PySpark operators used in 50+ production pipelines, including watermark-based incremental sources that replaced a 2-hour dependency chain with one 30-minute run.</li>
+                <li><strong>LLM agents.</strong> Built LLM agents for debugging (runs diagnostic SQL, matches 11 failure patterns: 1 to 2 hours saved per escalation) and data ingestion (about 50% less onboarding time per new data source).</li>
+                <li><strong>Integrations and upgrades.</strong> Shipped 9 third-party API integrations (auth, pagination, scheduling on Airflow and Argo) and led a Python 3.13 runtime upgrade of a shared library (NumPy 2, pandas 2.2), cutting failing tests from 28 to 6.</li>
+                <li><strong>Automation and reliability.</strong> Cut schema setup from 2 to 3 hours to one command and incident catch-up by 80%; on-call for 3 services with 260+ incidents resolved within SLA; 75 to 80%+ test coverage and zero SonarQube blockers for 9 quarters.</li>
+                <li><strong>Leadership.</strong> Wrote 8 solution designs and 10 runbooks; mentored 4 engineers and trained 4 intern batches in Python.</li>
               </ul>
             </div>
           </li>
@@ -146,45 +153,12 @@
       </div>
     </section>
 
-    <!-- EDUCATION -->
-    <section id="education" class="wrap">
-      <h2>Education</h2>
-      <ol class="timeline edu">
-        <li>
-          <p class="when">2020 to 2024</p>
-          <div>
-            <h3>B.Tech, Electrical Engineering, IIT Indore</h3>
-            <p class="where">CGPA 9.40/10, department rank 2</p>
-            <ul>
-              <li>Institute Gold Medal for the best all-rounder among graduating students, 2024.</li>
-              <li>B.Tech project: designed, fabricated and measured a working phased-array antenna with a self-designed metasurface layer that steers the beam without moving the antenna (10/10 credits).</li>
-              <li>Transferred into Electrical Engineering from Civil Engineering after the first two semesters, based on academic merit.</li>
-            </ul>
-          </div>
-        </li>
-        <li>
-          <p class="when">2020</p>
-          <div>
-            <h3>Senior Secondary, ISC Board</h3>
-            <p class="where">97.2%, district rank 2</p>
-          </div>
-        </li>
-        <li>
-          <p class="when">2018</p>
-          <div>
-            <h3>Secondary, ICSE Board</h3>
-            <p class="where">93.5%</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
     <!-- DECISIONS -->
     <section id="decisions" class="wrap">
       <h2>Design decisions</h2>
       <p class="section-lede">Engineering calls I made in production: the problem, the decision, and the trade-off. The patterns (idempotency, incremental processing, isolation, safe migrations) carry over to any backend.</p>
       <div class="decisions">
-        <details>
+        <details open>
           <summary><span class="d-head"><span class="d-title">Back up before acknowledging</span><span class="d-tags">Durability · at-least-once · backoff</span></span><span class="d-result">10 → 200,000 messages per run, zero loss</span></summary>
           <div class="d-body">
             <p><strong>Problem.</strong> A queue extractor read 10 messages per run and lost data whenever a run failed after deleting messages.</p>
@@ -269,6 +243,10 @@
             <p class="stack">React, Redux, Node.js, Express, Firebase, Razorpay, Google OAuth, Netlify, Render</p>
             <p class="links"><a href="https://github.com/thekhurapaatimind/NightCanteen_PWA_BruteForce">Source on GitHub</a></p>
           </article>
+        </div>
+        <details class="more">
+          <summary>More hackathons <span class="count">3</span></summary>
+        <div class="projects">
           <article>
             <h3>Real-time video calling app</h3>
             <p class="award">1st runner-up, HackSDK, hackathon by VideoSDK, 2021</p>
@@ -287,6 +265,7 @@
             <p><strong>Movie browser</strong> (Webify, Petrichor 2023, IIT Palakkad): a full-stack platform to list movies by genre with trailers, ratings, synopses, cast and watch links, built from scratch within the event.</p>
           </article>
         </div>
+        </details>
       </div>
     </section>
 
@@ -314,6 +293,40 @@
         <li>Led the web and video team for the Research and Industrial Conclave 2023 and built its website on my own; Chief of Public Affairs, Model United Nations, IIT Indore</li>
         <li>One of 4 engineers chosen to deliver company-wide Python training to 4 intern batches (2026)</li>
       </ul>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="band">
+      <div class="wrap">
+      <h2>Education</h2>
+      <ol class="timeline edu">
+        <li>
+          <p class="when">2020 to 2024</p>
+          <div>
+            <h3>B.Tech, Electrical Engineering, IIT Indore</h3>
+            <p class="where">CGPA 9.40/10, department rank 2</p>
+            <ul>
+              <li>Institute Gold Medal for the best all-rounder among graduating students, 2024.</li>
+              <li>B.Tech project: designed, fabricated and measured a working phased-array antenna with a self-designed metasurface layer that steers the beam without moving the antenna (10/10 credits).</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">2020</p>
+          <div>
+            <h3>Senior Secondary, ISC Board</h3>
+            <p class="where">97.2%, district rank 2</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2018</p>
+          <div>
+            <h3>Secondary, ICSE Board</h3>
+            <p class="where">93.5%</p>
+          </div>
+        </li>
+      </ol>
+      </div>
     </section>
 
     <!-- CONTACT -->
